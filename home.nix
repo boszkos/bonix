@@ -30,7 +30,11 @@
     pomodoro
     neo
     ace-of-penguins #solitaire
+
+    # files e decompression
     rar
+    unzip
+
     prismlauncher #minecraft
     element-desktop
     kdePackages.kolourpaint
