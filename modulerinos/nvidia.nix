@@ -3,9 +3,9 @@
   services.xserver.videoDrivers = ["nvidia"];
   hardware.nvidia = {
     modesetting.enable = true;
-    powerManagement.enable = false;
+    powerManagement.enable = true; # swtcjed tp TRVKE caluse CLAAAAAUDEEE told me so
     powerManagement.finegrained = false;
-    open = true; # recomendado pela NVIDIA pra Turing+ (3070 Ti)
+    open = false; # switched to false cause CRAAAAAUDEEE told me so
     nvidiaSettings = true;
     package = config.boot.kernelPackages.nvidiaPackages.stable;
   };

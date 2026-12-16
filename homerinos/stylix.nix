@@ -26,7 +26,7 @@ in {
     polarity = "dark";
 
     # pape
-    image = ../wallpapers/golden_waves_4k.png;
+    image = ../wallpapers/golden_waves_1080p.png;
     #fonts
     fonts = {
       monospace = {
