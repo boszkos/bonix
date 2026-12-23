@@ -2,9 +2,9 @@
   programs.nixcord = {
     enable = true; # enable Nixcord. Also installs discord package
     vesktop.enable = true;
-    discord = {
+    discord.electron = {
       enable = true;
-      vencord.enable = true;
+      clientMod = "vencord";
     };
     config = {
       # frameless = true; # set some Vencord options

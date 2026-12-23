@@ -1,4 +1,8 @@
-{pkgs, ...}: {
+{
+  pkgs,
+  inputs,
+  ...
+}: {
   home.username = "boszko";
   home.homeDirectory = "/home/boszko";
   home.stateVersion = "25.11";
@@ -51,6 +55,10 @@
     #volume e media keys
     pavucontrol
     playerctl
+
+    # Antigravity (base app + CLI)
+    inputs.antigravity-nix.packages.${pkgs.stdenv.hostPlatform.system}.google-antigravity
+    inputs.antigravity-nix.packages.${pkgs.stdenv.hostPlatform.system}.google-antigravity-cli
   ];
   nixpkgs.config.allowUnfree = true;
   #enable zen
