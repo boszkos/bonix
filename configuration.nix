@@ -47,6 +47,13 @@
   # chaveiro de senhas
   services.gnome.gnome-keyring.enable = true;
 
+  # mount
+  services = {
+    udisks2.enable = true;
+    gvfs.enable = true;
+    upower.enable = true;
+  };
+
   # Enable SWAP
   zramSwap.enable = true;
 

@@ -43,6 +43,8 @@
     element-desktop
     kdePackages.kolourpaint
     kdePackages.dolphin
+    kdePackages.kio-extras
+    kdePackages.kio-fuse
     wl-clicker
     r2modman #gerenciador de mods
     protontricks
@@ -63,4 +65,12 @@
   nixpkgs.config.allowUnfree = true;
   #enable zen
   programs.zen-browser.enable = true;
+
+  # udiskie
+  services.udiskie = {
+    enable = true;
+    automount = true;
+    notify = true;
+    tray = "auto";
+  };
 }
