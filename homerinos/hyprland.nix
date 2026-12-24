@@ -1,6 +1,11 @@
 {
   services.hyprpolkitagent.enable = true;
-  services.mako.enable = true;
+  services.mako = {
+    enable = true;
+    settings = {
+      layer = "overlay";
+    };
+  };
 
   wayland.windowManager.hyprland = {
     enable = true;
