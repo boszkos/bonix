@@ -15,6 +15,9 @@
       };
       display = {
         separator = "-";
+        color = {
+          keys = "blue";
+        };
       };
       modules = [
         "title"
