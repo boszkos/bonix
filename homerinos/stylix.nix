@@ -26,7 +26,7 @@ in {
     polarity = "dark";
 
     # pape
-    image = ../wallpapers/GrandKarcist.png;
+    image = ../wallpaperinos/GrandKarcist.png;
     #fonts
     fonts = {
       monospace = {
